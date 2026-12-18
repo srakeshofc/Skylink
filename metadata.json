@@ -1,0 +1,6 @@
+{
+  "name": "Skylink",
+  "description": "Modern real-time communication platform for instant messaging, HD audio and video calling, group conferences, and secure file sharing.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
